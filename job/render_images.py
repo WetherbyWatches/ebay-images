@@ -5,9 +5,13 @@ Output folder (default ./public) gets:
   feedback.png          - live feedback summary banner
   card-1.jpg..card-6.jpg - newest six live listings (photo, title, price)
   thumb-1.jpg..thumb-6.jpg - small square photos for the header strip
+  card-1.html..card-6.html, thumb-1.html..thumb-6.html - stable redirect pages. The eBay
+      template links each picture to its slot's .html page (fixed address); this script
+      rewrites the page every run so it forwards to the eBay item currently shown in that
+      slot (falls back to all live listings if a slot is empty or has no item number).
 Upload the whole folder, unchanged file names, to the image host each time.
 """
-import io, json, os, sys, datetime, subprocess
+import io, json, os, sys, datetime, subprocess, html, re
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -111,6 +115,34 @@ def card_png(i, item):
     th.save(os.path.join(OUT, f"thumb-{i}.jpg"), quality=86)
 
 
+ALL_LISTINGS = "https://www.ebay.co.uk/sch/i.html?_ssn=wetherbywatchesltd&_sop=10"
+
+
+def item_url(item):
+    iid = str((item or {}).get("item_id", ""))
+    return f"https://www.ebay.co.uk/itm/{iid}" if re.fullmatch(r"\d{9,15}", iid) else ALL_LISTINGS
+
+
+def redirect_html(name, item):
+    url = item_url(item)
+    u = html.escape(url, quote=True)
+    title = html.escape((item or {}).get("title", "Wetherby Watches live eBay listings"))
+    page = f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>{title}</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={u}">
+<link rel="canonical" href="{u}">
+<script>location.replace({json.dumps(url)});</script>
+</head><body style="font-family:Arial,sans-serif;background:#050505;color:#f7f2e8;text-align:center;padding:40px">
+<p>Opening the listing on eBay&hellip;</p>
+<p><a href="{u}" style="color:#e2c777">Tap here if it doesn't open: {title}</a></p>
+</body></html>
+"""
+    with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
+        f.write(page)
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     data = json.load(open(os.path.join(HERE, "data.json")))
@@ -118,8 +150,11 @@ def main():
     feedback_png(data["feedback"], when)
     items = data["listings"][:N_CARDS]
     for i in range(1, N_CARDS + 1):
-        card_png(i, items[i - 1] if i <= len(items) else None)
-    print("Images written to", OUT)
+        item = items[i - 1] if i <= len(items) else None
+        card_png(i, item)
+        redirect_html(f"card-{i}.html", item)   # same slot data as card-i.jpg
+        redirect_html(f"thumb-{i}.html", item)  # thumb-i.jpg is cropped from card-i
+    print("Images and redirect pages written to", OUT)
 
 
 if __name__ == "__main__":

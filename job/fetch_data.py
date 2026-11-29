@@ -78,8 +78,11 @@ def feedback():
 def listings():
     s = get(f"https://www.ebay.co.uk/str/{STORE}?_sop=10&rt=nc")
     items = []
-    for part in s.split("class=str-item-card__link")[1:]:
+    parts = s.split("class=str-item-card__link")
+    for k, part in enumerate(parts[1:], 1):
         pre = part
+        # the card's own item link sits just before its class attribute (end of the previous chunk)
+        own = re.findall(r"ebay\.co\.uk/itm/(\d{9,15})", parts[k - 1][-4000:])
         img = re.search(r"i\.ebayimg\.com/images/g/([A-Za-z0-9_-]+)/", pre)
         title = re.search(r"str-item-card__property-title[^>]*><span[^>]*>([^<]+)</span>", pre)
         price = re.search(r"property-displayPrice\">([^<]+)<", pre)
@@ -87,10 +90,8 @@ def listings():
             continue
         items.append({"title": html.unescape(title.group(1)).strip(),
                       "price": html.unescape(price.group(1)).strip() if price else "",
-                      "image": f"https://i.ebayimg.com/images/g/{img.group(1)}/s-l800.jpg"})
-    ids = re.findall(r"<a href=https://www\.ebay\.co\.uk/itm/(\d{12})[^>]*class=str-item-card__link", s)
-    for it, iid in zip(items, ids):
-        it["item_id"] = iid
+                      "image": f"https://i.ebayimg.com/images/g/{img.group(1)}/s-l800.jpg",
+                      "item_id": own[-1] if own else ""})
     return items
 
 
