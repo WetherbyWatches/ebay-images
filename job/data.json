@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-11-29T07:48+00:00",
+  "fetched_at": "2026-11-30T08:13+00:00",
   "feedback": {
-    "score": 4095,
+    "score": 4089,
     "positive_pct": "100%",
     "positive": {
-      "1m": 12,
-      "6m": 79,
-      "12m": 359
+      "1m": 13,
+      "6m": 80,
+      "12m": 358
     },
     "neutral_12m": 0,
     "negative_12m": 0,
@@ -31,12 +31,24 @@
     "member_since": "18-Jul-04",
     "top_rated": true,
     "recent_comments": [
+      "Order delivered on time with no issues",
       "Very prompt delivery, item exactly as described",
-      "Beautiful watch. Great service",
-      "Order delivered on time with no issues"
+      "Beautiful watch. Great service"
     ]
   },
   "listings": [
+    {
+      "title": "TAG Heuer Formula 1 Solargraph 38mm Pink Limited Edition WBY1165 New Unworn 2026",
+      "price": "£1,349.00",
+      "image": "https://i.ebayimg.com/images/g/jb0AAeSwvcdrDDoJ/s-l800.jpg",
+      "item_id": "147703905947"
+    },
+    {
+      "title": "2025 TAG Heuer Formula 1 Solargraph 38mm WBY1111.BA0042 full set warranty 2030",
+      "price": "£1,299.00",
+      "image": "https://i.ebayimg.com/images/g/zM0AAeSwu8NrDChU/s-l800.jpg",
+      "item_id": "137973024871"
+    },
     {
       "title": "2024 TAG Heuer Aquaracer Professional 1000 Superdiver full set warranty 2029",
       "price": "£2,999.00",
@@ -122,40 +134,34 @@
       "item_id": "147674538812"
     },
     {
-      "title": "Hublot Classic Fusion 511.NX.7170.LR 45mm watch box + online reg 1 yr warranty",
-      "price": "£3,999.00",
-      "image": "https://i.ebayimg.com/images/g/g0oAAeSwgNJq3bsa/s-l800.jpg",
-      "item_id": "137918554495"
-    },
-    {
       "title": "Tag Heuer Monza WR2110 watch running well 6 months warranty new rally strap",
       "price": "£2,199.00",
       "image": "https://i.ebayimg.com/images/g/pmgAAeSwgEtqz4Il/s-l800.jpg",
-      "item_id": "147674416915"
+      "item_id": "137918554495"
     },
     {
       "title": "Omega Seamaster Railmaster auto 40mm watch full set Omega warranty Dec 2028",
       "price": "£3,899.00",
       "image": "https://i.ebayimg.com/images/g/uJkAAeSw-k5qyO-7/s-l800.jpg",
-      "item_id": "137898982138"
+      "item_id": "147674416915"
     },
     {
       "title": "2026 Tag Heuer Aquaracer green auto COSC watch 42mm new unworn warranty 2031",
       "price": "£2,719.15",
       "image": "https://i.ebayimg.com/images/g/gQ4AAeSw7Z5qwivV/s-l800.jpg",
-      "item_id": "137898125369"
+      "item_id": "137898982138"
     },
     {
       "title": "Tag Heuer Aquaracer Night Diver auto lumed dial watch full set 1 year warranty",
       "price": "£2,124.15",
       "image": "https://i.ebayimg.com/images/g/2sQAAeSwKRpqv6Cr/s-l800.jpg",
-      "item_id": "147678815911"
+      "item_id": "137898125369"
     },
     {
       "title": "2026 Tag Heuer Ladies Aquaracer diamond dial new unworn warranty 2031 RRP £3250",
       "price": "£2,039.15",
       "image": "https://i.ebayimg.com/images/g/LcYAAeSwzetqulGq/s-l800.jpg",
-      "item_id": "147651176409"
+      "item_id": "147678815911"
     },
     {
       "title": "Tag Heuer Bracelet links link BA0850 Formula One F1 with split cotter pin fixing",
@@ -264,12 +270,6 @@
       "price": "£12.74",
       "image": "https://i.ebayimg.com/images/g/4gMAAeSw7vhobQeG/s-l800.jpg",
       "item_id": "137773561833"
-    },
-    {
-      "title": "Tag Heuer watch bracelet links BA0843/1 / BA0970/1  FM0345 Formula One Pin tube",
-      "price": "£50.99",
-      "image": "https://i.ebayimg.com/images/g/H2QAAeSwx4po9AGj/s-l800.jpg",
-      "item_id": "137773561834"
     }
   ]
 }
