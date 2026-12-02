@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-01T09:03+00:00",
+  "fetched_at": "2026-12-02T09:02+00:00",
   "feedback": {
-    "score": 4089,
+    "score": 4097,
     "positive_pct": "100%",
     "positive": {
       "1m": 14,
       "6m": 80,
-      "12m": 358
+      "12m": 357
     },
     "neutral_12m": 0,
     "negative_12m": 0,
@@ -37,6 +37,12 @@
     ]
   },
   "listings": [
+    {
+      "title": "1992 TAG Heuer Formula 1 Lume Dial 35mm Quartz Vintage Full Set Box Papers",
+      "price": "£779.00",
+      "image": "https://i.ebayimg.com/images/g/O2cAAeSw0SprDrVr/s-l800.jpg",
+      "item_id": "147706816752"
+    },
     {
       "title": "Omega Speedmaster Moonphase 44.25mm Black 304.30.44.52.01.001 Full Set 2026",
       "price": "£8,199.00",
@@ -116,22 +122,10 @@
       "item_id": "137947153069"
     },
     {
-      "title": "TAG Heuer Formula 1 Red Bull Racing watch F1 near mint full set 1 year warranty",
-      "price": "£1,375.00",
-      "image": "https://i.ebayimg.com/images/g/i34AAeSwbZ1q9fXv/s-l800.jpg",
-      "item_id": "147677802810"
-    },
-    {
       "title": "Tag Heuer Monaco Automatic watch Cal 6 full set 1 year warranty WW2110",
       "price": "£2,149.00",
       "image": "https://i.ebayimg.com/images/g/y3UAAeSwfIxq8xdC/s-l800.jpg",
       "item_id": "147674538812"
-    },
-    {
-      "title": "2026 Longines Hydroconquest blue automatic watch nr mint full set warranty 2031",
-      "price": "£1,099.00",
-      "image": "https://i.ebayimg.com/images/g/IsIAAeSw82Rq8whb/s-l800.jpg",
-      "item_id": "137918554495"
     },
     {
       "title": "Tag Heuer Carrera Day Date Chronograph watch near mint full set warranty CV2A1V",
@@ -165,13 +159,13 @@
     },
     {
       "title": "2026 Tag Heuer Aquaracer green auto COSC watch 42mm new unworn warranty 2031",
-      "price": "£3,199.00",
+      "price": "£2,995.00",
       "image": "https://i.ebayimg.com/images/g/gQ4AAeSw7Z5qwivV/s-l800.jpg",
       "item_id": "147618161434"
     },
     {
       "title": "Tag Heuer Aquaracer Night Diver auto lumed dial watch full set 1 year warranty",
-      "price": "£2,499.00",
+      "price": "£1,999.00",
       "image": "https://i.ebayimg.com/images/g/2sQAAeSwKRpqv6Cr/s-l800.jpg",
       "item_id": "137804199757"
     },
@@ -201,7 +195,7 @@
     },
     {
       "title": "Tag Heuer ladies unisex pink Carrera automatic watch 36mm full set 1 yr warranty",
-      "price": "£2,599.00",
+      "price": "£2,495.00",
       "image": "https://i.ebayimg.com/images/g/6tAAAeSw6PpqVLsz/s-l800.jpg",
       "item_id": "137773561827"
     },
@@ -213,7 +207,7 @@
     },
     {
       "title": "Breitling Avenger 43 Automatic Watch near mint full set 1 year waranty A17318",
-      "price": "£2,499.00",
+      "price": "£2,295.00",
       "image": "https://i.ebayimg.com/images/g/4I8AAeSwCNRqT2de/s-l800.jpg",
       "item_id": "137773561829"
     },
@@ -270,6 +264,12 @@
       "price": "£24.99",
       "image": "https://i.ebayimg.com/images/g/J24AAOSw-rdn2AY6/s-l800.jpg",
       "item_id": "137773561842"
+    },
+    {
+      "title": "Tag Heuer COSC chronometer  certified booklet leaflet insert box brown",
+      "price": "£14.99",
+      "image": "https://i.ebayimg.com/images/g/7zcAAeSwE1RobQYa/s-l800.jpg",
+      "item_id": "137773561845"
     }
   ]
 }
