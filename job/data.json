@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-02T09:02+00:00",
+  "fetched_at": "2026-12-03T09:13+00:00",
   "feedback": {
-    "score": 4097,
+    "score": 4054,
     "positive_pct": "100%",
     "positive": {
-      "1m": 14,
+      "1m": 13,
       "6m": 80,
-      "12m": 357
+      "12m": 356
     },
     "neutral_12m": 0,
     "negative_12m": 0,
@@ -33,7 +33,7 @@
     "recent_comments": [
       "Order delivered on time with no issues",
       "Order delivered on time with no issues",
-      "Very prompt delivery, item exactly as described"
+      "Order delivered on time with no issues"
     ]
   },
   "listings": [
@@ -98,18 +98,6 @@
       "item_id": "137962068165"
     },
     {
-      "title": "2024 Breitling Superocean 46 Blue Watch A17378E71C1A1 full set 1 year warranty",
-      "price": "£2,799.00",
-      "image": "https://i.ebayimg.com/images/g/LT8AAeSwz7JrArrg/s-l800.jpg",
-      "item_id": "147692456117"
-    },
-    {
-      "title": "Oris Aquis New York Harbour limited edition watch full set 1 year warranty mens",
-      "price": "£1,399.00",
-      "image": "https://i.ebayimg.com/images/g/zrMAAeSwDLlrAYRJ/s-l800.jpg",
-      "item_id": "147691111324"
-    },
-    {
       "title": "OMEGA Seamaster Chrono yellow Watch 44mm full set 1 year warranty running well",
       "price": "£3,499.00",
       "image": "https://i.ebayimg.com/images/g/AysAAeSwWqprAGxc/s-l800.jpg",
@@ -126,6 +114,12 @@
       "price": "£2,149.00",
       "image": "https://i.ebayimg.com/images/g/y3UAAeSwfIxq8xdC/s-l800.jpg",
       "item_id": "147674538812"
+    },
+    {
+      "title": "2026 Longines Hydroconquest blue automatic watch nr mint full set warranty 2031",
+      "price": "£1,099.00",
+      "image": "https://i.ebayimg.com/images/g/IsIAAeSw82Rq8whb/s-l800.jpg",
+      "item_id": "137918554495"
     },
     {
       "title": "Tag Heuer Carrera Day Date Chronograph watch near mint full set warranty CV2A1V",
@@ -168,12 +162,6 @@
       "price": "£1,999.00",
       "image": "https://i.ebayimg.com/images/g/2sQAAeSwKRpqv6Cr/s-l800.jpg",
       "item_id": "137804199757"
-    },
-    {
-      "title": "Tag Heuer Bracelet links link BA0850 Formula One F1 with split cotter pin fixing",
-      "price": "£39.99",
-      "image": "https://i.ebayimg.com/images/g/dm4AAOSwk-Rj94zU/s-l800.jpg",
-      "item_id": "137773561855"
     },
     {
       "title": "Watch box travel case hard shell robust rugged coffin for Patek watches",
@@ -270,6 +258,18 @@
       "price": "£14.99",
       "image": "https://i.ebayimg.com/images/g/7zcAAeSwE1RobQYa/s-l800.jpg",
       "item_id": "137773561845"
+    },
+    {
+      "title": "Tag Heuer Manchester United Formula One F1  booklet leaflet insert box",
+      "price": "£14.99",
+      "image": "https://i.ebayimg.com/images/g/4gMAAeSw7vhobQeG/s-l800.jpg",
+      "item_id": "137773561846"
+    },
+    {
+      "title": "Tag Heuer 24 Preferred Owner Program CD-ROM DVD  ONLY  Tag Heuer Watches",
+      "price": "£14.99",
+      "image": "https://i.ebayimg.com/images/g/H2QAAeSwx4po9AGj/s-l800.jpg",
+      "item_id": "137773561849"
     }
   ]
 }
