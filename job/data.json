@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-04T07:58+00:00",
+  "fetched_at": "2026-12-05T07:47+00:00",
   "feedback": {
     "score": 4098,
     "positive_pct": "100%",
     "positive": {
       "1m": 12,
-      "6m": 80,
+      "6m": 79,
       "12m": 356
     },
     "neutral_12m": 0,
@@ -92,12 +92,6 @@
       "item_id": "147698832302"
     },
     {
-      "title": "Genuine TAG Heuer Watch Box Set Black Leather Red Stitching Presentation New",
-      "price": "£79.99",
-      "image": "https://i.ebayimg.com/images/g/PdYAAeSwXYlrBvct/s-l800.jpg",
-      "item_id": "137962068165"
-    },
-    {
       "title": "OMEGA Seamaster Chrono yellow Watch 44mm full set 1 year warranty running well",
       "price": "£3,499.00",
       "image": "https://i.ebayimg.com/images/g/AysAAeSwWqprAGxc/s-l800.jpg",
@@ -114,12 +108,6 @@
       "price": "£2,149.00",
       "image": "https://i.ebayimg.com/images/g/y3UAAeSwfIxq8xdC/s-l800.jpg",
       "item_id": "147674538812"
-    },
-    {
-      "title": "2026 Longines Hydroconquest blue automatic watch nr mint full set warranty 2031",
-      "price": "£1,099.00",
-      "image": "https://i.ebayimg.com/images/g/IsIAAeSw82Rq8whb/s-l800.jpg",
-      "item_id": "137918554495"
     },
     {
       "title": "Tag Heuer Carrera Day Date Chronograph watch near mint full set warranty CV2A1V",
@@ -270,6 +258,12 @@
       "price": "£14.99",
       "image": "https://i.ebayimg.com/images/g/4gMAAeSw7vhobQeG/s-l800.jpg",
       "item_id": "137773561846"
+    },
+    {
+      "title": "Tag Heuer watch bracelet links BA0843/1 / BA0970/1  FM0345 Formula One Pin tube",
+      "price": "£59.99",
+      "image": "https://i.ebayimg.com/images/g/H2QAAeSwx4po9AGj/s-l800.jpg",
+      "item_id": "137773561847"
     }
   ]
 }
