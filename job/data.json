@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-13T08:34+00:00",
+  "fetched_at": "2026-12-14T09:06+00:00",
   "feedback": {
     "score": 4102,
     "positive_pct": "100%",
     "positive": {
-      "1m": 13,
-      "6m": 74,
+      "1m": 12,
+      "6m": 72,
       "12m": 355
     },
     "neutral_12m": 0,
@@ -44,12 +44,6 @@
       "item_id": "147726408577"
     },
     {
-      "title": "TAG Heuer Monaco 37mm Black Dial Quartz Square Full Set with Receipt 2018",
-      "price": "£1,799.00",
-      "image": "https://i.ebayimg.com/images/g/vxAAAeSwtBdrHTOH/s-l800.jpg",
-      "item_id": "147725866291"
-    },
-    {
       "title": "Omega Speedmaster Racing 40mm Black Dial Co-Axial Chronograph Full Set 2019",
       "price": "£3,499.00",
       "image": "https://i.ebayimg.com/images/g/kegAAeSwoOVrGraA/s-l800.jpg",
@@ -72,12 +66,6 @@
       "price": "£2,199.00",
       "image": "https://i.ebayimg.com/images/g/OtgAAeSwl15rDYlJ/s-l800.jpg",
       "item_id": "147705313855"
-    },
-    {
-      "title": "Breitling Avenger Seawolf 45mm Yellow A17319101I1X1 3000m Automatic Box Warranty",
-      "price": "£2,499.00",
-      "image": "https://i.ebayimg.com/images/g/4ooAAeSw8k1rDW2N/s-l800.jpg",
-      "item_id": "147705195769"
     },
     {
       "title": "TAG Heuer Formula 1 Solargraph 38mm Pink Limited Edition WBY1165 New Unworn 2026",
@@ -150,12 +138,6 @@
       "price": "£1,999.00",
       "image": "https://i.ebayimg.com/images/g/2sQAAeSwKRpqv6Cr/s-l800.jpg",
       "item_id": "137804199757"
-    },
-    {
-      "title": "Tag Heuer Bracelet links link BA0850 Formula One F1 with split cotter pin fixing",
-      "price": "£39.99",
-      "image": "https://i.ebayimg.com/images/g/dm4AAOSwk-Rj94zU/s-l800.jpg",
-      "item_id": "137773561855"
     },
     {
       "title": "Watch box travel case hard shell robust rugged coffin for Patek watches",
@@ -260,10 +242,22 @@
       "item_id": "137773561846"
     },
     {
-      "title": "Tag Heuer 24 Preferred Owner Program CD-ROM DVD  ONLY  Tag Heuer Watches",
-      "price": "£14.99",
-      "image": "https://i.ebayimg.com/images/g/H2QAAeSwx4po9AGj/s-l800.jpg",
-      "item_id": "137773561849"
+      "title": "Breitling Colt Skyracer instruction manual English Francais Deutsch Italiano etc",
+      "price": "£54.99",
+      "image": "https://i.ebayimg.com/images/g/ZOAAAOSwsW1nk53s/s-l800.jpg",
+      "item_id": "137773561851"
+    },
+    {
+      "title": "Tag Heuer watch Bracelet half short link BA0927 Aquaracer FM0341 with fittings",
+      "price": "£49.99",
+      "image": "https://i.ebayimg.com/images/g/-qkAAOSwqBxnyepU/s-l800.jpg",
+      "item_id": "137773561854"
+    },
+    {
+      "title": "Rolex Oyster Perpetual Datejust 36 Roman dial watch M116200 1 year warranty",
+      "price": "£5,295.00",
+      "image": "https://i.ebayimg.com/images/g/Qh4AAeSwmuxqrQRe/s-l800.jpg",
+      "item_id": "137803695760"
     }
   ]
 }
