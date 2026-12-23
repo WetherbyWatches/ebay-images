@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-22T07:42+00:00",
+  "fetched_at": "2026-12-23T07:42+00:00",
   "feedback": {
     "score": 4108,
     "positive_pct": "100%",
     "positive": {
-      "1m": 15,
-      "6m": 74,
-      "12m": 351
+      "1m": 14,
+      "6m": 73,
+      "12m": 350
     },
     "neutral_12m": 0,
     "negative_12m": 0,
@@ -38,6 +38,24 @@
   },
   "listings": [
     {
+      "title": "December 2026 Breitling Superocean Heritage B31 40mm Green Dial New Unworn",
+      "price": "£4,280.00",
+      "image": "https://i.ebayimg.com/images/g/obEAAeSwcLFrKoIe/s-l800.jpg",
+      "item_id": "138024287505"
+    },
+    {
+      "title": "December 2026 Breitling Avenger 42 Night Mission Military Stealth New Unworn",
+      "price": "£4,160.00",
+      "image": "https://i.ebayimg.com/images/g/SE4AAeSwTTBrKnR-/s-l800.jpg",
+      "item_id": "147739992468"
+    },
+    {
+      "title": "December 2026 New Unworn Breitling Chronomat 32 Ladies Pink Diamond Dial",
+      "price": "£3,440.00",
+      "image": "https://i.ebayimg.com/images/g/HdIAAeSwblVrKmgF/s-l800.jpg",
+      "item_id": "147739941091"
+    },
+    {
       "title": "December 2026 Omega Seamaster Diver 300M No Date 42mm Black Mesh Full Set",
       "price": "£5,499.00",
       "image": "https://i.ebayimg.com/images/g/9gkAAeSwL6JrKWyA/s-l800.jpg",
@@ -60,12 +78,6 @@
       "price": "£1,699.00",
       "image": "https://i.ebayimg.com/images/g/NRYAAeSw7SFrJl-s/s-l800.jpg",
       "item_id": "138017831421"
-    },
-    {
-      "title": "Omega Speedmaster Professional Moonwatch 42mm Black Dial Full Set 2021",
-      "price": "£4,299.00",
-      "image": "https://i.ebayimg.com/images/g/ApcAAeSwmTZrJVtT/s-l800.jpg",
-      "item_id": "138016344497"
     },
     {
       "title": "Bremont Broadsword Recon HMAF Limited Edition 162/200 40mm Unworn Full Set 2023",
@@ -264,18 +276,6 @@
       "price": "£59.99",
       "image": "https://i.ebayimg.com/images/g/7MgAAeSwZp9o4Wbe/s-l800.jpg",
       "item_id": "137773561835"
-    },
-    {
-      "title": "Watch box travel case hard shell robust rugged coffin for Seiko watches",
-      "price": "£24.99",
-      "image": "https://i.ebayimg.com/images/g/IYwAAOSwEr9n2Apz/s-l800.jpg",
-      "item_id": "137773561836"
-    },
-    {
-      "title": "Tag Heuer Precious Stones Diamond certificate for ladies Aquaracer WAY131L",
-      "price": "£49.99",
-      "image": "https://i.ebayimg.com/images/g/H2QAAeSwx4po9AGj/s-l800.jpg",
-      "item_id": "137773561838"
     }
   ]
 }
