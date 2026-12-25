@@ -1,39 +1,39 @@
 {
-  "fetched_at": "2026-12-24T07:42+00:00",
+  "fetched_at": "2026-12-25T07:42+00:00",
   "feedback": {
-    "score": 4108,
+    "score": 4110,
     "positive_pct": "100%",
     "positive": {
-      "1m": 14,
-      "6m": 73,
+      "1m": 15,
+      "6m": 75,
       "12m": 350
     },
     "neutral_12m": 0,
     "negative_12m": 0,
     "dsr": {
       "Accurate description": {
-        "count": 87,
+        "count": 89,
         "avg": 5.0
       },
       "Reasonable postage cost": {
-        "count": 126,
+        "count": 128,
         "avg": 5.0
       },
       "Delivery time": {
-        "count": 113,
+        "count": 115,
         "avg": 5.0
       },
       "Communication": {
-        "count": 109,
+        "count": 111,
         "avg": 5.0
       }
     },
     "member_since": "18-Jul-04",
     "top_rated": true,
     "recent_comments": [
+      "Very pleased with the watch, fantastic condition and arrived in very quick time, thank you.",
       "Order delivered on time with no issues",
-      "Order delivered on time with no issues",
-      "Excellent watch and excellent service."
+      "Order delivered on time with no issues"
     ]
   },
   "listings": [
@@ -138,12 +138,6 @@
       "price": "£1,449.00",
       "image": "https://i.ebayimg.com/images/g/uzoAAeSwFHZrHZS3/s-l800.jpg",
       "item_id": "147726408577"
-    },
-    {
-      "title": "Omega Speedmaster Racing 40mm Black Dial Co-Axial Chronograph Full Set 2019",
-      "price": "£3,499.00",
-      "image": "https://i.ebayimg.com/images/g/kegAAeSwoOVrGraA/s-l800.jpg",
-      "item_id": "147722769402"
     },
     {
       "title": "TAG Heuer Formula 1 Lume Dial 35mm Quartz Vintage Full Set Box Papers 1992",
@@ -278,10 +272,10 @@
       "item_id": "137773561836"
     },
     {
-      "title": "Tag Heuer Precious Stones Diamond certificate for ladies Aquaracer WAY131L",
-      "price": "£49.99",
-      "image": "https://i.ebayimg.com/images/g/H2QAAeSwx4po9AGj/s-l800.jpg",
-      "item_id": "137773561838"
+      "title": "Zippo Lighter with Tiger design Logo brand new in box free UK delivery",
+      "price": "£34.99",
+      "image": "https://i.ebayimg.com/images/g/F3AAAeSwYkRpe1G-/s-l800.jpg",
+      "item_id": "137773561839"
     }
   ]
 }
