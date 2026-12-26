@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-25T07:42+00:00",
+  "fetched_at": "2026-12-26T13:37+00:00",
   "feedback": {
     "score": 4110,
     "positive_pct": "100%",
     "positive": {
       "1m": 15,
       "6m": 75,
-      "12m": 350
+      "12m": 349
     },
     "neutral_12m": 0,
     "negative_12m": 0,
