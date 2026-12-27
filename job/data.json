@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-26T13:37+00:00",
+  "fetched_at": "2026-12-27T13:51+00:00",
   "feedback": {
     "score": 4110,
     "positive_pct": "100%",
     "positive": {
       "1m": 15,
-      "6m": 75,
-      "12m": 349
+      "6m": 74,
+      "12m": 348
     },
     "neutral_12m": 0,
     "negative_12m": 0,
@@ -42,12 +42,6 @@
       "price": "£10,999.00",
       "image": "https://i.ebayimg.com/images/g/5pcAAeSweu5rLA0T/s-l800.jpg",
       "item_id": "147741507394"
-    },
-    {
-      "title": "December 2026 Breitling Superocean Heritage B31 40mm Green Dial New Unworn",
-      "price": "£4,280.00",
-      "image": "https://i.ebayimg.com/images/g/obEAAeSwcLFrKoIe/s-l800.jpg",
-      "item_id": "138024287505"
     },
     {
       "title": "December 2026 Breitling Avenger 42 Night Mission Military Stealth New Unworn",
@@ -140,6 +134,12 @@
       "item_id": "147726408577"
     },
     {
+      "title": "Omega Speedmaster Racing 40mm Black Dial Co-Axial Chronograph Full Set 2019",
+      "price": "£3,499.00",
+      "image": "https://i.ebayimg.com/images/g/kegAAeSwoOVrGraA/s-l800.jpg",
+      "item_id": "138032330393"
+    },
+    {
       "title": "TAG Heuer Formula 1 Lume Dial 35mm Quartz Vintage Full Set Box Papers 1992",
       "price": "£779.00",
       "image": "https://i.ebayimg.com/images/g/O2cAAeSw0SprDrVr/s-l800.jpg",
@@ -224,12 +224,6 @@
       "item_id": "137773561826"
     },
     {
-      "title": "Tag Heuer ladies unisex pink Carrera automatic watch 36mm full set 1 yr warranty",
-      "price": "£2,495.00",
-      "image": "https://i.ebayimg.com/images/g/6tAAAeSw6PpqVLsz/s-l800.jpg",
-      "item_id": "137773561827"
-    },
-    {
       "title": "Tag Heuer genuine Red Bull Racing empty box current range inner outer",
       "price": "£220.00",
       "image": "https://i.ebayimg.com/images/g/Ot0AAeSwlnto4TXK/s-l800.jpg",
@@ -276,6 +270,12 @@
       "price": "£34.99",
       "image": "https://i.ebayimg.com/images/g/F3AAAeSwYkRpe1G-/s-l800.jpg",
       "item_id": "137773561839"
+    },
+    {
+      "title": "2025 Tudor 1926 Luna moonphase watch near mint Tudor warranty Oct 2030 full set",
+      "price": "£2,299.00",
+      "image": "https://i.ebayimg.com/images/g/Az8AAeSwLGBp-0Q4/s-l800.jpg",
+      "item_id": "137773561840"
     }
   ]
 }
