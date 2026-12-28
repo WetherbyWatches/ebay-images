@@ -1,30 +1,30 @@
 {
-  "fetched_at": "2026-12-27T13:51+00:00",
+  "fetched_at": "2026-12-28T17:08+00:00",
   "feedback": {
-    "score": 4110,
+    "score": 4111,
     "positive_pct": "100%",
     "positive": {
-      "1m": 15,
-      "6m": 74,
-      "12m": 348
+      "1m": 16,
+      "6m": 75,
+      "12m": 349
     },
     "neutral_12m": 0,
     "negative_12m": 0,
     "dsr": {
       "Accurate description": {
-        "count": 89,
+        "count": 90,
         "avg": 5.0
       },
       "Reasonable postage cost": {
-        "count": 128,
+        "count": 129,
         "avg": 5.0
       },
       "Delivery time": {
-        "count": 115,
+        "count": 116,
         "avg": 5.0
       },
       "Communication": {
-        "count": 111,
+        "count": 112,
         "avg": 5.0
       }
     },
@@ -78,12 +78,6 @@
       "price": "£1,699.00",
       "image": "https://i.ebayimg.com/images/g/NRYAAeSw7SFrJl-s/s-l800.jpg",
       "item_id": "138017831421"
-    },
-    {
-      "title": "Bremont Broadsword Recon HMAF Limited Edition 162/200 40mm Unworn Full Set 2023",
-      "price": "£2,399.00",
-      "image": "https://i.ebayimg.com/images/g/ZE8AAeSwjAFrH9Zp/s-l800.jpg",
-      "item_id": "147737406474"
     },
     {
       "title": "TAG Heuer Monza Calibre 17 Automatic Chronograph 38mm Black Dial Watch & Box",
@@ -144,12 +138,6 @@
       "price": "£779.00",
       "image": "https://i.ebayimg.com/images/g/O2cAAeSw0SprDrVr/s-l800.jpg",
       "item_id": "147706816752"
-    },
-    {
-      "title": "TAG Heuer Aquaracer Professional 300 GMT 43mm Blue WBP2010.FT6198 Full Set 2022",
-      "price": "£2,199.00",
-      "image": "https://i.ebayimg.com/images/g/OtgAAeSwl15rDYlJ/s-l800.jpg",
-      "item_id": "147705313855"
     },
     {
       "title": "TAG Heuer Aquaracer Professional 1000 Superdiver full set 2024 warranty 2029",
@@ -276,6 +264,18 @@
       "price": "£2,299.00",
       "image": "https://i.ebayimg.com/images/g/Az8AAeSwLGBp-0Q4/s-l800.jpg",
       "item_id": "137773561840"
+    },
+    {
+      "title": "Watch box travel case hard shell robust rugged coffin for Citizen watches",
+      "price": "£24.99",
+      "image": "https://i.ebayimg.com/images/g/J24AAOSw-rdn2AY6/s-l800.jpg",
+      "item_id": "137773561842"
+    },
+    {
+      "title": "Tag Heuer COSC chronometer  certified booklet leaflet insert box brown",
+      "price": "£14.99",
+      "image": "https://i.ebayimg.com/images/g/7zcAAeSwE1RobQYa/s-l800.jpg",
+      "item_id": "137773561845"
     }
   ]
 }
