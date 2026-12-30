@@ -1,42 +1,54 @@
 {
-  "fetched_at": "2026-12-29T15:21+00:00",
+  "fetched_at": "2026-12-30T14:39+00:00",
   "feedback": {
-    "score": 4112,
+    "score": 4114,
     "positive_pct": "100%",
     "positive": {
-      "1m": 16,
-      "6m": 74,
+      "1m": 17,
+      "6m": 76,
       "12m": 348
     },
     "neutral_12m": 0,
     "negative_12m": 0,
     "dsr": {
       "Accurate description": {
-        "count": 89,
+        "count": 90,
         "avg": 5.0
       },
       "Reasonable postage cost": {
-        "count": 128,
+        "count": 129,
         "avg": 5.0
       },
       "Delivery time": {
-        "count": 115,
+        "count": 116,
         "avg": 5.0
       },
       "Communication": {
-        "count": 111,
+        "count": 112,
         "avg": 5.0
       }
     },
     "member_since": "18-Jul-04",
     "top_rated": true,
     "recent_comments": [
+      "Great watch box delivered real quick!! Thanks. Highly recommended seller",
       "Order delivered on time with no issues",
-      "Very pleased with the watch, fantastic condition and arrived in very quick time, thank you.",
       "Order delivered on time with no issues"
     ]
   },
   "listings": [
+    {
+      "title": "Genuine Rolex World Service Green Leather Travel / Service Pouch & Box",
+      "price": "£89.99",
+      "image": "https://i.ebayimg.com/images/g/B6QAAeSwAqdrNORN/s-l800.jpg",
+      "item_id": "147749768761"
+    },
+    {
+      "title": "2025 Tudor Royal 38mm Blue Roman Dial Full Set Tudor Warranty 2030",
+      "price": "£1,999.00",
+      "image": "https://i.ebayimg.com/images/g/JZoAAeSwWoFrM-BQ/s-l800.jpg",
+      "item_id": "138038916212"
+    },
     {
       "title": "Rolex Lady-Datejust 28mm £1,047.60 Rolex Service & Warranty to January 2029 2016",
       "price": "£10,999.00",
@@ -102,18 +114,6 @@
       "price": "£3,199.00",
       "image": "https://i.ebayimg.com/images/g/GgUAAeSwJv5rICF1/s-l800.jpg",
       "item_id": "138008147160"
-    },
-    {
-      "title": "Omega Seamaster Diver 300M Quartz 41mm Black Wave Dial Full Set 2010",
-      "price": "£2,699.00",
-      "image": "https://i.ebayimg.com/images/g/1Q0AAeSwoDFrIBz3/s-l800.jpg",
-      "item_id": "138008057400"
-    },
-    {
-      "title": "Longines HydroConquest 39mm Blue Ceramic Bezel Automatic Near Mint Full Set 2026",
-      "price": "£1,799.00",
-      "image": "https://i.ebayimg.com/images/g/eXEAAeSwryJrH-GD/s-l800.jpg",
-      "item_id": "138007561996"
     },
     {
       "title": "Omega Seamaster Diver 300M 42mm Steel & Sedna Gold Blue Ceramic Full Set 2020",
@@ -276,6 +276,12 @@
       "price": "£14.99",
       "image": "https://i.ebayimg.com/images/g/7zcAAeSwE1RobQYa/s-l800.jpg",
       "item_id": "137773561845"
+    },
+    {
+      "title": "Tag Heuer Manchester United Formula One F1  booklet leaflet insert box",
+      "price": "£14.99",
+      "image": "https://i.ebayimg.com/images/g/4gMAAeSw7vhobQeG/s-l800.jpg",
+      "item_id": "137773561846"
     }
   ]
 }
