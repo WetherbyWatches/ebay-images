@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-30T14:39+00:00",
+  "fetched_at": "2026-12-31T14:49+00:00",
   "feedback": {
-    "score": 4114,
+    "score": 4115,
     "positive_pct": "100%",
     "positive": {
-      "1m": 17,
+      "1m": 16,
       "6m": 76,
-      "12m": 348
+      "12m": 350
     },
     "neutral_12m": 0,
     "negative_12m": 0,
@@ -38,6 +38,12 @@
   },
   "listings": [
     {
+      "title": "TAG Heuer Monaco 37mm Black Dial Quartz with Box and Manual",
+      "price": "£1,599.00",
+      "image": "https://i.ebayimg.com/images/g/AV0AAeSwTcJrNUgF/s-l800.jpg",
+      "item_id": "138041233053"
+    },
+    {
       "title": "Genuine Rolex World Service Green Leather Travel / Service Pouch & Box",
       "price": "£89.99",
       "image": "https://i.ebayimg.com/images/g/B6QAAeSwAqdrNORN/s-l800.jpg",
@@ -66,12 +72,6 @@
       "price": "£3,440.00",
       "image": "https://i.ebayimg.com/images/g/HdIAAeSwblVrKmgF/s-l800.jpg",
       "item_id": "147739941091"
-    },
-    {
-      "title": "December 2026 Omega Seamaster Diver 300M No Date 42mm Black Mesh Full Set",
-      "price": "£5,499.00",
-      "image": "https://i.ebayimg.com/images/g/9gkAAeSwL6JrKWyA/s-l800.jpg",
-      "item_id": "147738925454"
     },
     {
       "title": "Breitling Avenger Automatic 43 Black Dial New Rubber Strap + Original Strap 2020",
