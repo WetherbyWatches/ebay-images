@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-31T14:49+00:00",
+  "fetched_at": "2027-01-01T15:16+00:00",
   "feedback": {
     "score": 4115,
     "positive_pct": "100%",
     "positive": {
-      "1m": 16,
-      "6m": 76,
-      "12m": 350
+      "1m": 18,
+      "6m": 75,
+      "12m": 348
     },
     "neutral_12m": 0,
     "negative_12m": 0,
@@ -84,12 +84,6 @@
       "price": "£4,699.00",
       "image": "https://i.ebayimg.com/images/g/NukAAeSwsblrKUn5/s-l800.jpg",
       "item_id": "138022389312"
-    },
-    {
-      "title": "Tudor Oyster Big Rose 34mm Manual Wind Watch Rolex Case 1960",
-      "price": "£1,699.00",
-      "image": "https://i.ebayimg.com/images/g/NRYAAeSw7SFrJl-s/s-l800.jpg",
-      "item_id": "138017831421"
     },
     {
       "title": "TAG Heuer Monza Calibre 17 Automatic Chronograph 38mm Black Dial Watch & Box",
@@ -282,6 +276,12 @@
       "price": "£14.99",
       "image": "https://i.ebayimg.com/images/g/4gMAAeSw7vhobQeG/s-l800.jpg",
       "item_id": "137773561846"
+    },
+    {
+      "title": "Tag Heuer watch bracelet links BA0843/1 / BA0970/1  FM0345 Formula One Pin tube",
+      "price": "£59.99",
+      "image": "https://i.ebayimg.com/images/g/H2QAAeSwx4po9AGj/s-l800.jpg",
+      "item_id": "137773561847"
     }
   ]
 }
